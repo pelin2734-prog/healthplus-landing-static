@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health+ UK Turkish Cypriot Care Programme Application</title>
+  <meta name="theme-color" content="#071B33">
+  <meta name="description" content="Health+ application form for UK-based Turkish Cypriots and families connected to North Cyprus.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="lang-tr form-page">
+  <header class="main-header">
+    <div class="container header-container">
+      <a class="logo" href="index.html"><span class="logo-mark">+</span><span>Kamiloğlu Hospital <span class="accent-text">Health+</span></span></a>
+      <div class="header-actions">
+        <div class="language-switch">
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn active" id="btn-tr" onclick="setLang('tr')">TR</button>
+        </div>
+        <a href="index.html" class="btn btn-outline" data-lang-en="Back to Website" data-lang-tr="Siteye Dön">Back to Website</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="application-shell">
+    <section class="form-hero bg-navy text-white">
+      <div class="container form-hero-grid">
+        <div>
+          <span class="section-kicker" data-lang-en="Dedicated application route" data-lang-tr="Özel başvuru akışı">Dedicated application route</span>
+          <h1 data-lang-en="Health+ UK Turkish Cypriot Care Programme" data-lang-tr="İngiltere’de Yaşayan Kıbrıslı Türkler İçin Health+ Sağlık Planlama Formu">Health+ UK Turkish Cypriot Care Programme</h1>
+          <p data-lang-en="For Turkish Cypriots living in the UK, people planning a visit to North Cyprus, and families who want support for relatives in North Cyprus." data-lang-tr="İngiltere’de yaşayan Kıbrıslı Türkler, Kuzey Kıbrıs ziyareti planlayan kişiler ve Kuzey Kıbrıs’taki yakınları için sağlık takibi organize etmek isteyen aileler için hazırlanmıştır.">For Turkish Cypriots living in the UK, people planning a visit to North Cyprus, and families who want support for relatives in North Cyprus.</p>
+        </div>
+        <div class="form-visual-card" aria-hidden="true">
+          <strong data-lang-en="Plan before you travel" data-lang-tr="Gelmeden önce planlayın">Plan before you travel</strong>
+          <span data-lang-en="North Cyprus assessment" data-lang-tr="Kuzey Kıbrıs değerlendirmesi">North Cyprus assessment</span>
+          <span data-lang-en="Online follow-up after return" data-lang-tr="Dönüş sonrası online takip">Online follow-up after return</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section">
+      <div class="container form-layout">
+        <div class="form-intro-card">
+          <h2 data-lang-en="How this form works" data-lang-tr="Bu form nasıl çalışır?">How this form works</h2>
+          <p data-lang-en="Complete the short form. Your answers will be prepared as a WhatsApp message to the Health+ coordination line. This can later be replaced by a Tally/CRM form without changing the page structure." data-lang-tr="Kısa formu doldurun. Yanıtlarınız Health+ koordinasyon hattına WhatsApp mesajı olarak hazırlanır. Bu yapı daha sonra Tally/CRM formu ile değiştirilebilir.">Complete the short form. Your answers will be prepared as a WhatsApp message to the Health+ coordination line. This can later be replaced by a Tally/CRM form without changing the page structure.</p>
+          <ul class="feature-list compact-list">
+            <li data-lang-en="Before travel planning" data-lang-tr="Seyahat öncesi planlama">Before travel planning</li>
+            <li data-lang-en="North Cyprus visit coordination" data-lang-tr="Kuzey Kıbrıs ziyareti koordinasyonu">North Cyprus visit coordination</li>
+            <li data-lang-en="Family follow-up in North Cyprus" data-lang-tr="Kuzey Kıbrıs’taki aile bireyleri için takip">Family follow-up in North Cyprus</li>
+          </ul>
+        </div>
+
+        <form class="healthplus-form" id="ukCareForm">
+          <label><span data-lang-en="Full name" data-lang-tr="Ad soyad">Full name</span><input name="name" required></label>
+          <label><span data-lang-en="WhatsApp / phone number with country code" data-lang-tr="WhatsApp / telefon numarası (ülke kodu ile)">WhatsApp / phone number with country code</span>
+            <small class="field-hint" data-lang-en="Please include the country code, for example +44 7xxx xxx xxx or +90 5xx xxx xx xx." data-lang-tr="Lütfen ülke kodu ile yazın. Örnek: +44 7xxx xxx xxx veya +90 5xx xxx xx xx.">Please include the country code, for example +44 7xxx xxx xxx or +90 5xx xxx xx xx.</small>
+            <input name="phone" type="tel" inputmode="tel" placeholder="+44 7xxx xxx xxx / +90 5xx xxx xx xx" data-placeholder-en="+44 7xxx xxx xxx / +90 5xx xxx xx xx" data-placeholder-tr="+44 7xxx xxx xxx / +90 5xx xxx xx xx" required></label>
+          <label><span data-lang-en="Email (optional)" data-lang-tr="E-posta (opsiyonel)">Email (optional)</span><input name="email" type="email"></label>
+          <label><span data-lang-en="Current city / country" data-lang-tr="Şu anda yaşadığınız şehir / ülke">Current city / country</span><input name="city" placeholder="London, UK" data-placeholder-en="London, UK" data-placeholder-tr="Londra, İngiltere"></label>
+          <label><span data-lang-en="When are you planning to visit North Cyprus?" data-lang-tr="Kuzey Kıbrıs’a ne zaman gelmeyi planlıyorsunuz?">When are you planning to visit North Cyprus?</span><input name="visit_date" placeholder="Month / approximate date" data-placeholder-en="Month / approximate date" data-placeholder-tr="Ay / yaklaşık tarih"></label>
+          <label><span data-lang-en="How long will you stay in North Cyprus?" data-lang-tr="Kuzey Kıbrıs’ta ne kadar kalacaksınız?">How long will you stay in North Cyprus?</span><input name="stay" placeholder="e.g. 7 days / 2 weeks" data-placeholder-en="e.g. 7 days / 2 weeks" data-placeholder-tr="Örn. 7 gün / 2 hafta"></label>
+          <label><span data-lang-en="Is this request for yourself or a family member?" data-lang-tr="Başvuru kendiniz için mi, aile bireyiniz için mi?">Is this request for yourself or a family member?</span>
+            <select name="for_whom">
+              <option value="For myself" data-lang-en="For myself" data-lang-tr="Kendim için">For myself</option>
+              <option value="For a family member in North Cyprus" data-lang-en="For a family member in North Cyprus" data-lang-tr="Kuzey Kıbrıs’taki aile bireyim için">For a family member in North Cyprus</option>
+              <option value="For both myself and family" data-lang-en="For both myself and family" data-lang-tr="Hem kendim hem ailem için">For both myself and family</option>
+            </select>
+          </label>
+          <label><span data-lang-en="Which Health+ service are you interested in?" data-lang-tr="Hangi Health+ hizmetiyle ilgileniyorsunuz?">Which Health+ service are you interested in?</span>
+            <select name="service">
+              <option value="Genetic Risk Mapping" data-lang-en="Genetic Risk Mapping" data-lang-tr="Genetik Risk Haritası">Genetic Risk Mapping</option>
+              <option value="Personalised Check-up Planning" data-lang-en="Personalised Check-up Planning" data-lang-tr="Kişiselleştirilmiş Check-up Planlama">Personalised Check-up Planning</option>
+              <option value="Cardiovascular Risk Assessment" data-lang-en="Cardiovascular Risk Assessment" data-lang-tr="Kardiyovasküler Risk Değerlendirmesi">Cardiovascular Risk Assessment</option>
+              <option value="Longevity & Metabolic Age Assessment" data-lang-en="Longevity & Metabolic Age Assessment" data-lang-tr="Longevity ve Metabolik Yaş Değerlendirmesi">Longevity & Metabolic Age Assessment</option>
+              <option value="Online Doctor Follow-up" data-lang-en="Online Doctor Follow-up" data-lang-tr="Online Doktor Takibi">Online Doctor Follow-up</option>
+              <option value="Family Health Follow-up in North Cyprus" data-lang-en="Family Health Follow-up in North Cyprus" data-lang-tr="Kuzey Kıbrıs’taki Aile Bireyleri İçin Sağlık Takibi">Family Health Follow-up in North Cyprus</option>
+              <option value="Emergency / Quick Support" data-lang-en="Emergency / Quick Support" data-lang-tr="Acil Yardım / Hızlı Destek">Emergency / Quick Support</option>
+            </select>
+          </label>
+          <label><span data-lang-en="Known medical conditions / regular medication" data-lang-tr="Bilinen hastalıklar / düzenli ilaçlar">Known medical conditions / regular medication</span><textarea name="medical" rows="3"></textarea></label>
+          <label><span data-lang-en="Who referred you to Health+?" data-lang-tr="Health+’ı kimden / nereden duydunuz?">Who referred you to Health+?</span>
+            <select name="referral">
+              <option value="Community association" data-lang-en="Community association" data-lang-tr="Dernek / topluluk">Community association</option>
+              <option value="Solicitor" data-lang-en="Solicitor" data-lang-tr="Avukat / solicitor">Solicitor</option>
+              <option value="Accountant" data-lang-en="Accountant" data-lang-tr="Muhasebeci / accountant">Accountant</option>
+              <option value="Estate agent / property consultant" data-lang-en="Estate agent / property consultant" data-lang-tr="Emlakçı / property danışmanı">Estate agent / property consultant</option>
+              <option value="Travel agency" data-lang-en="Travel agency" data-lang-tr="Seyahat acentesi">Travel agency</option>
+              <option value="Family / friend" data-lang-en="Family / friend" data-lang-tr="Aile / arkadaş">Family / friend</option>
+              <option value="Social media" data-lang-en="Social media" data-lang-tr="Sosyal medya">Social media</option>
+              <option value="Other" data-lang-en="Other" data-lang-tr="Diğer">Other</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary form-submit" data-lang-en="Send Application via WhatsApp" data-lang-tr="Başvuruyu WhatsApp ile Gönder">Send Application via WhatsApp</button>
+          <p class="form-note" data-lang-en="This is not an emergency service. For urgent symptoms, seek emergency medical care immediately." data-lang-tr="Bu bir acil servis değildir. Acil belirtilerde derhal acil tıbbi yardım alın.">This is not an emergency service. For urgent symptoms, seek emergency medical care immediately.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let currentLang = 'en';
+
+    window.setLang = function(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.body.className = 'lang-' + lang + ' form-page';
+
+      document.querySelectorAll('[data-lang-en]').forEach(el => {
+        if (lang === 'tr' && el.getAttribute('data-lang-tr')) {
+          el.innerHTML = el.getAttribute('data-lang-tr');
+        } else {
+          el.innerHTML = el.getAttribute('data-lang-en');
+        }
+      });
+
+      document.querySelectorAll('[data-placeholder-en]').forEach(el => {
+        el.setAttribute('placeholder', lang === 'tr' ? el.getAttribute('data-placeholder-tr') : el.getAttribute('data-placeholder-en'));
+      });
+
+      document.querySelectorAll('select option[data-lang-en]').forEach(opt => {
+        opt.textContent = lang === 'tr' ? opt.getAttribute('data-lang-tr') : opt.getAttribute('data-lang-en');
+      });
+
+      document.getElementById('btn-en').classList.remove('active');
+      document.getElementById('btn-tr').classList.remove('active');
+      document.getElementById('btn-' + lang).classList.add('active');
+    };
+
+    const initialLang = new URLSearchParams(window.location.search).get('lang') || 'tr';
+    setLang(initialLang === 'en' ? 'en' : 'tr');
+
+    function optionLabel(selectName) {
+      const select = document.querySelector(`[name="${selectName}"]`);
+      const opt = select ? select.options[select.selectedIndex] : null;
+      if (!opt) return '';
+      return currentLang === 'tr' && opt.getAttribute('data-lang-tr') ? opt.getAttribute('data-lang-tr') : opt.getAttribute('data-lang-en') || opt.value || opt.textContent;
+    }
+
+    document.getElementById('ukCareForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(this).entries());
+
+      const title = currentLang === 'tr'
+        ? 'Health+ İngiltere’de Yaşayan Kıbrıslı Türkler İçin Başvuru'
+        : 'Health+ UK Turkish Cypriot Care Programme Application';
+
+      const labels = currentLang === 'tr'
+        ? {
+            name: 'Ad soyad',
+            phone: 'Telefon',
+            email: 'E-posta',
+            city: 'Şehir / ülke',
+            visit: 'Kuzey Kıbrıs ziyaret tarihi',
+            stay: 'Kalış süresi',
+            whom: 'Başvuru kimin için',
+            service: 'İlgilenilen hizmet',
+            medical: 'Tıbbi notlar',
+            referral: 'Yönlendiren kaynak'
+          }
+        : {
+            name: 'Name',
+            phone: 'Phone',
+            email: 'Email',
+            city: 'City/Country',
+            visit: 'Visit to North Cyprus',
+            stay: 'Stay duration',
+            whom: 'Request for',
+            service: 'Service',
+            medical: 'Medical notes',
+            referral: 'Referral'
+          };
+
+      const msg =
+        `${title}
+
+` +
+        `${labels.name}: ${data.name || ''}
+` +
+        `${labels.phone}: ${data.phone || ''}
+` +
+        `${labels.email}: ${data.email || ''}
+` +
+        `${labels.city}: ${data.city || ''}
+` +
+        `${labels.visit}: ${data.visit_date || ''}
+` +
+        `${labels.stay}: ${data.stay || ''}
+` +
+        `${labels.whom}: ${optionLabel('for_whom')}
+` +
+        `${labels.service}: ${optionLabel('service')}
+` +
+        `${labels.medical}: ${data.medical || ''}
+` +
+        `${labels.referral}: ${optionLabel('referral')}`;
+
+      const encodedMsg = encodeURIComponent(msg);
+      window.location.href = `https://api.whatsapp.com/send?phone=905338428459&text=${encodedMsg}`;
+    });
+  </script>
+</body>
+</html>

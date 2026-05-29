@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamiloğlu Hospital Health+ | Personalised Preventive Healthcare</title>
+    <meta name="description" content="Doctor-led personalised check-up planning, cardiovascular risk assessment, genetic risk mapping, longevity and online follow-up in North Cyprus.">
+    <meta name="theme-color" content="#071B33">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Health+">
+    <link rel="manifest" href="manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="lang-tr">
+
+    <!-- Header / Nav -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo"><span class="logo-mark">+</span><span>Kamiloğlu Hospital <span class="accent-text">Health+</span></span></div>
+            <div class="header-actions">
+                <div class="language-switch">
+                    <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn active" id="btn-tr" onclick="setLang('tr')">TR</button>
+                </div>
+                
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero bg-navy text-white">
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <h4 class="hero-eyebrow" data-lang-en="Doctor-led preventive healthcare" data-lang-tr="Doktor liderliğinde koruyucu sağlık">Doktor liderliğinde koruyucu sağlık</h4>
+                <h1>Kamiloğlu Hospital <span class="hero-gradient">Health+</span></h1>
+                <p class="subheadline" data-lang-en="Personalised screening, genetic risk assessment, cardiovascular risk review and structured follow-up for people who want a clearer picture of their health risks and next steps." data-lang-tr="Sağlık risklerini daha net görmek isteyen kişiler için kişiselleştirilmiş tarama, genetik risk değerlendirmesi, kardiyovasküler risk incelemesi ve yapılandırılmış takip programı.">Sağlık risklerini daha net görmek isteyen kişiler için kişiselleştirilmiş tarama, genetik risk değerlendirmesi, kardiyovasküler risk incelemesi ve yapılandırılmış takip programı.</p>
+                <div class="hero-uk-priority">
+                    <a href="uk-application.html?lang=tr" class="btn btn-uk-priority">
+                        <span data-lang-en="For UK-based Turkish Cypriots" data-lang-tr="İngiltere’de yaşayan Kıbrıslı Türkler için">İngiltere’de yaşayan Kıbrıslı Türkler için</span>
+                        <strong data-lang-en="Start North Cyprus Health Planning" data-lang-tr="Kuzey Kıbrıs sağlık planlamasına başla">Kuzey Kıbrıs sağlık planlamasına başla</strong>
+                    </a>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#programmes" class="btn btn-primary" data-lang-en="Start Personalised Health Planning" data-lang-tr="Kişiye özel sağlık planlamasına başla">Kişiye özel sağlık planlamasına başla</a>
+                    <a href="https://wa.me/905391057053?text=Hello%2C%20I%20would%20like%20more%20information%20about%20Kamilo%C4%9Flu%20Hospital%20Health%2B."
+                        class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-lang-en="Contact via WhatsApp" data-lang-tr="WhatsApp ile İletişime Geçin">WhatsApp ile İletişime Geçin</a>
+                </div>
+                <div class="hero-trust-row">
+                    <span data-lang-en="Personalised check-up" data-lang-tr="Kişisel check-up">Personalised check-up</span>
+                    <span data-lang-en="Risk-based planning" data-lang-tr="Riske göre planlama">Risk-based planning</span>
+                    <span data-lang-en="Online follow-up" data-lang-tr="Online takip">Online follow-up</span>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-image-shell hero-slideshow-shell">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-slideshow" id="heroSlideshow">
+                        <img class="hero-slide active" src="assets/hero-slide-1.png" alt="" />
+                        <img class="hero-slide" src="assets/hero-slide-2.png" alt="" />
+                        <img class="hero-slide" src="assets/hero-slide-3.png" alt="" />
+                        <img class="hero-slide" src="assets/hero-slide-4.png" alt="" />
+                    </div>
+                    <a class="hero-uk-overlay" href="uk-application.html?lang=tr">
+                        <span class="hero-uk-kicker" data-lang-en="For UK-based Turkish Cypriots" data-lang-tr="İngiltere’de yaşayan Kıbrıslı Türkler için">İngiltere’de yaşayan Kıbrıslı Türkler için</span>
+                        <strong data-lang-en="For Turkish Cypriots in the UK" data-lang-tr="İngiltere’deki Kıbrıslı Türkler İçin">For Turkish Cypriots in the UK</strong>
+                        <span class="hero-uk-text" data-lang-en="Plan your North Cyprus health check or family follow-up before you travel." data-lang-tr="Kuzey Kıbrıs sağlık kontrolünüzü veya aile takibini gelmeden planlayın.">Plan your North Cyprus health check or family follow-up before you travel.</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="accent-stripe"></div>
+    </section>
+
+    <!-- 2. What is Health+? -->
+    <section class="what-is-health bg-light py-section">
+        <div class="container text-center">
+            <h2 class="section-title" data-lang-en="What is Health+?" data-lang-tr="Health+ Nedir?">What is Health+?</h2>
+            <p class="section-desc" data-lang-en="Health+ is a doctor-led preventive healthcare pathway designed to support earlier identification of cardiovascular, metabolic and genetic risk factors through personalised screening, clinical review and structured follow-up." data-lang-tr="Health+, kişiselleştirilmiş tarama, klinik değerlendirme ve yapılandırılmış takip yoluyla kardiyovasküler, metabolik ve genetik risk faktörlerinin erken teşhisini desteklemek için tasarlanmış doktor liderliğinde koruyucu bir sağlık programıdır.">Health+ is a doctor-led preventive healthcare pathway designed to support earlier
+                identification of cardiovascular, metabolic and genetic risk factors through personalised screening,
+                clinical review and structured follow-up.</p>
+        </div>
+    </section>
+
+    <!-- 3. UK Turkish Cypriot Programme -->
+    <section class="uk-programme py-section">
+        <div class="container">
+            <div class="uk-programme-card">
+                <div class="uk-copy">
+                    <span class="section-kicker" data-lang-en="For UK-based Turkish Cypriots" data-lang-tr="İngiltere’de yaşayan Kıbrıslı Türkler için">İngiltere’de yaşayan Kıbrıslı Türkler için</span>
+                    <h2 class="section-title" data-lang-en="Health+ for UK-based Turkish Cypriots" data-lang-tr="İngiltere’de Yaşayan Kıbrıslı Türkler İçin Health+">Health+ for UK-based Turkish Cypriots</h2>
+                    <p class="section-desc" data-lang-en="Plan your personalised health check before visiting North Cyprus. Complete your assessments during your stay, then continue your follow-up online after returning to the UK." data-lang-tr="Kuzey Kıbrıs’a gelmeden kişisel sağlık planınızı hazırlayın. Ziyaretiniz sırasında tetkik ve görüşmelerinizi tamamlayın, İngiltere’ye döndükten sonra online takibinizi sürdürün.">Plan your personalised health check before visiting North Cyprus. Complete your assessments during your stay, then continue your follow-up online after returning to the UK.</p>
+                    <p class="uk-tagline" data-lang-en="Plan before you travel. Complete your health check in North Cyprus. Continue your follow-up online after returning to the UK." data-lang-tr="Gelmeden önce planla. Kuzey Kıbrıs’ta tamamla. Döndükten sonra online takip et.">Plan before you travel. Complete your health check in North Cyprus. Continue your follow-up online after returning to the UK.</p>
+                    <div class="hero-buttons">
+                        <a href="uk-application.html?lang=tr" class="btn btn-primary" data-lang-en="Start UK Health Planning" data-lang-tr="İngiltere–Kuzey Kıbrıs Sağlık Planlamasına Başla">Start Health Planning</a>
+                        <a href="https://wa.me/905391057053?text=Hello%2C%20I%20am%20a%20UK-based%20Turkish%20Cypriot%20and%20would%20like%20to%20plan%20a%20Health%2B%20assessment%20before%20visiting%20North%20Cyprus." class="btn btn-light" target="_blank" rel="noopener noreferrer" data-lang-en="Ask via WhatsApp" data-lang-tr="WhatsApp ile Sor">Ask via WhatsApp</a>
+                    </div>
+                </div>
+                <div class="uk-points">
+                    <div><strong data-lang-en="Before travel" data-lang-tr="Seyahat öncesi">Before travel</strong><span data-lang-en="Pre-assessment and planning" data-lang-tr="Ön değerlendirme ve planlama">Pre-assessment and planning</span></div>
+                    <div><strong data-lang-en="In North Cyprus" data-lang-tr="Kuzey Kıbrıs’ta">In North Cyprus</strong><span data-lang-en="Tests and doctor review" data-lang-tr="Tetkikler ve doktor görüşmesi">Tests and doctor review</span></div>
+                    <div><strong data-lang-en="After return" data-lang-tr="Dönüş sonrası">After return</strong><span data-lang-en="Online follow-up" data-lang-tr="Online takip">Online follow-up</span></div>
+                    <div><strong data-lang-en="For family" data-lang-tr="Aile için">For family</strong><span data-lang-en="Support for relatives in North Cyprus" data-lang-tr="Kuzey Kıbrıs’taki yakınlar için destek">Support for relatives in North Cyprus</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. What Health+ Includes -->
+    <section class="care-includes py-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-lang-en="What Health+ Includes" data-lang-tr="Health+ Neleri Kapsar?">What Health+ Includes</h2>
+            <div class="grid cards-grid">
+                <div class="card text-card">
+                    <h3 data-lang-en="Personalised screening" data-lang-tr="Kişiselleştirilmiş tarama">Personalised screening</h3>
+                    <p data-lang-en="Structured pre-assessment based on personal health background, risk factors and priorities." data-lang-tr="Kişisel sağlık geçmişine, risk faktörlerine ve önceliklere dayalı yapılandırılmış ön değerlendirme.">Structured pre-assessment based on personal health background, risk factors and priorities.</p>
+                </div>
+                <div class="card text-card">
+                    <h3 data-lang-en="Genetic risk assessment" data-lang-tr="Genetik risk değerlendirmesi">Genetic risk assessment</h3>
+                    <p data-lang-en="Where appropriate, genetic risk evaluation may support more personalised prevention planning." data-lang-tr="Uygun görüldüğünde, daha kişiselleştirilmiş önleme planlamasını desteklemek için genetik risk değerlendirmesi.">Where appropriate, genetic risk evaluation may support more personalised prevention planning.</p>
+                </div>
+                <div class="card text-card">
+                    <h3 data-lang-en="Doctor-led review" data-lang-tr="Doktor değerlendirmesi">Doctor-led review</h3>
+                    <p data-lang-en="Clinical review helps interpret screening results and guide appropriate next steps." data-lang-tr="Tarama sonuçlarını yorumlamak ve uygun sonraki adımları yönlendirmek için klinik değerlendirme.">Clinical review helps interpret screening results and guide appropriate next steps.</p>
+                </div>
+                <div class="card text-card">
+                    <h3 data-lang-en="Structured follow-up" data-lang-tr="Yapılandırılmış takip">Structured follow-up</h3>
+                    <p data-lang-en="Follow-up can be organised according to risk profile, results and clinical needs." data-lang-tr="Risk profiline, sonuçlara ve klinik ihtiyaçlara göre takip organize edilir.">Follow-up can be organised according to risk profile, results and clinical needs.</p>
+                </div>
+                <div class="card text-card">
+                    <h3 data-lang-en="Remote access available" data-lang-tr="Uzaktan erişim imkanı">Remote access available</h3>
+                    <p data-lang-en="Selected parts of the process may begin remotely, including pre-assessment and follow-up coordination." data-lang-tr="Sürecin belirli bölümleri, ön değerlendirme ve takip koordinasyonu dahil olmak üzere uzaktan başlatılabilir.">Selected parts of the process may begin remotely, including pre-assessment and follow-up
+                        coordination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Who is Health+ For? -->
+    <section class="who-is-it-for bg-light py-section">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-content">
+                    <h2 class="section-title" data-lang-en="Who is Health+ For?" data-lang-tr="Health+ Kimler İçin Uygun?">Who is Health+ For?</h2>
+                    <ul class="feature-list">
+                        <li data-lang-en="People with a family history of heart disease, diabetes, cancer or early sudden death" data-lang-tr="Ailesinde kalp hastalığı, diyabet, kanser veya erken ani ölüm öyküsü olan kişiler">People with a family history of heart disease, diabetes, cancer or early sudden death</li>
+                        <li data-lang-en="People over 30 who want a clearer health risk profile" data-lang-tr="Daha net bir sağlık risk profili isteyen 30 yaş üstü kişiler">People over 30 who want a clearer health risk profile</li>
+                        <li data-lang-en="Smokers or former smokers" data-lang-tr="Sigara içenler veya eski içiciler">Smokers or former smokers</li>
+                        <li data-lang-en="People with hypertension, cholesterol, weight concerns or sedentary lifestyle" data-lang-tr="Hipertansiyon, kolesterol, kilo veya hareketsiz yaşam tarzı endişeleri olan kişiler">People with hypertension, cholesterol, weight concerns or sedentary lifestyle</li>
+                        <li data-lang-en="People who want structured follow-up, not only a one-time test list" data-lang-tr="Sadece tek seferlik bir test listesi değil, yapılandırılmış bir takip isteyen kişiler">People who want structured follow-up, not only a one-time test list</li>
+                        <li data-lang-en="International patients or expats who want accessible medical guidance" data-lang-tr="Erişilebilir tıbbi rehberlik isteyen uluslararası hastalar veya yabancı uyruklular">International patients or expats who want accessible medical guidance</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3 data-lang-en="Doctor-led preventive pathway" data-lang-tr="Doktor liderliğinde koruyucu sağlık rotası">Doctor-led preventive pathway</h3>
+                    <p data-lang-en="A structured approach combining screening, clinical review and follow-up coordination according to each patient’s risk profile." data-lang-tr="Her hastanın risk profiline göre tarama, klinik değerlendirme ve takip koordinasyonunu birleştiren yapılandırılmış bir yaklaşım.">A structured approach combining screening, clinical review and follow-up coordination according
+                        to each patient’s risk profile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Programme Options -->
+<section class="programmes py-section" id="programmes">
+  <div class="container">
+    <h2 class="section-title text-center" data-lang-en="Health+ Programme Options" data-lang-tr="Health+ Program Seçenekleri">Health+ Programme Options</h2>
+    <p class="section-intro text-center" data-lang-en="Please choose the option that best matches your interest. Each pathway opens the appropriate form or request route." data-lang-tr="Lütfen ilginize en uygun seçeneği belirleyin. Her rota uygun formu veya talep yönlendirmesini açar.">
+      Please choose the option that best matches your interest. Each pathway opens the appropriate form or request route.
+    </p>
+
+    <div class="programme-grid">
+      <!-- 1. Genetic Risk & Family History Assessment -->
+      <div class="programme-card programme-card--genetic">
+        <div class="programme-media" aria-hidden="true">
+          <span class="programme-number">01</span>
+          <div class="programme-visual programme-visual--genetic"></div>
+          <span class="programme-media-title" data-lang-en="Genetic Risk" data-lang-tr="Genetik Risk">Genetic Risk</span>
+          <small>DNA • Family History</small>
+        </div>
+        <div class="card-accent"></div>
+        <h3 data-lang-en="Genetic Risk Mapping" data-lang-tr="Genetik Risk Haritası">Genetic Risk Mapping</h3>
+        <p data-lang-en="Using international laboratory infrastructure, your sample is analyzed to identify genetic predispositions, personal risk profile and preventive health strategies, interpreted through physician evaluation." data-lang-tr="Uluslararası laboratuvar altyapısı ile sizden alınan numune analiz edilir; hastalıklara genetik yatkınlıklarınız, kişisel risk profiliniz ve koruyucu sağlık stratejileriniz hekim değerlendirmesiyle haritalandırılır.">
+          Using international laboratory infrastructure, your sample is analyzed to identify genetic predispositions, personal risk profile and preventive health strategies, interpreted through physician evaluation.
+        </p>
+        <a id="genetic-form-btn-en" class="programme-card-button" data-lang="en" href="https://tally.so/r/816YYP" target="_blank" rel="noopener noreferrer">
+          <span>Start Genetic Assessment</span>
+        </a>
+        <a id="genetic-form-btn-tr" class="programme-card-button" data-lang="tr" href="https://tally.so/r/D4Z2dq" target="_blank" rel="noopener noreferrer">
+          <span>Genetik Değerlendirmeyi Başlat</span>
+        </a>
+      </div>
+
+      <!-- 2. Personalised Check-up Planning -->
+      <div class="programme-card programme-card--checkup">
+        <div class="programme-media" aria-hidden="true">
+          <span class="programme-number">02</span>
+          <div class="programme-visual programme-visual--checkup"></div>
+          <span class="programme-media-title" data-lang-en="Personalised Check-up" data-lang-tr="Kişisel Check-up">Personalised Check-up</span>
+          <small>Risk-based Planning</small>
+        </div>
+        <div class="card-accent"></div>
+        <h3 data-lang-en="Personalised Check-up Planning" data-lang-tr="Kişiselleştirilmiş Check-up Planlama">Personalised Check-up Planning</h3>
+        <p data-lang-en="A more suitable check-up plan is created based on your age, medical history, family history, lifestyle and current health concerns, instead of offering the same standard package to everyone." data-lang-tr="Yaşınız, sağlık geçmişiniz, aile öykünüz, yaşam tarzınız ve mevcut şikâyetleriniz dikkate alınarak; standart paket yaklaşımı yerine kişisel risklerinize göre daha anlamlı bir check-up planı oluşturulur.">
+          A more suitable check-up plan is created based on your age, medical history, family history, lifestyle and current health concerns, instead of offering the same standard package to everyone.
+        </p>
+        <a id="checkup-form-btn-en" class="programme-card-button" data-lang="en" href="https://tally.so/r/LZ6v1p" target="_blank" rel="noopener noreferrer">
+          <span>Fill Out the Check-up Form</span>
+        </a>
+        <a id="checkup-form-btn-tr" class="programme-card-button" data-lang="tr" href="https://tally.so/r/lbMVLo" target="_blank" rel="noopener noreferrer">
+          <span>Check-up Formunu Doldur</span>
+        </a>
+      </div>
+
+      <!-- 3. Cardiovascular Risk Screening -->
+      <div class="programme-card programme-card--cardio">
+        <div class="programme-media" aria-hidden="true">
+          <span class="programme-number">03</span>
+          <div class="programme-visual programme-visual--cardio"></div>
+          <span class="programme-media-title" data-lang-en="Cardiovascular Risk" data-lang-tr="Kardiyovasküler Risk">Cardiovascular Risk</span>
+          <small>Heart • Vascular</small>
+        </div>
+        <div class="card-accent"></div>
+        <h3 data-lang-en="Cardiovascular Risk Assessment" data-lang-tr="Kardiyovasküler Risk Değerlendirmesi">Cardiovascular Risk Assessment</h3>
+        <p data-lang-en="Blood pressure, cholesterol, family history, smoking, lifestyle and metabolic indicators are assessed together to detect overlooked risks related to heart and vascular diseases at an early stage." data-lang-tr="Kalp ve damar hastalıklarına yönelik fark edilmemiş risklerinizi erken dönemde değerlendirmek için tansiyon, kolesterol, aile öyküsü, sigara, yaşam tarzı ve metabolik göstergeler birlikte ele alınır.">
+          Blood pressure, cholesterol, family history, smoking, lifestyle and metabolic indicators are assessed together to detect overlooked risks related to heart and vascular diseases at an early stage.
+        </p>
+        <a id="cardio-form-btn-en" class="programme-card-button" data-lang="en" href="https://tally.so/r/Me6Wl0" target="_blank" rel="noopener noreferrer">
+          <span>Start Cardiovascular Screening</span>
+        </a>
+        <a id="cardio-form-btn-tr" class="programme-card-button" data-lang="tr" href="https://tally.so/r/449ZkB" target="_blank" rel="noopener noreferrer">
+          <span>Kardiyovasküler Taramayı Başlat</span>
+        </a>
+      </div>
+
+      <!-- 4. Longevity & Metabolic Age Assessment -->
+      <div class="programme-card programme-card--longevity">
+        <div class="programme-media" aria-hidden="true">
+          <span class="programme-number">04</span>
+          <div class="programme-visual programme-visual--longevity"></div>
+          <span class="programme-media-title" data-lang-en="Longevity" data-lang-tr="Longevity">Longevity</span>
+          <small>Metabolic Age</small>
+        </div>
+        <div class="card-accent"></div>
+        <h3 data-lang-en="Longevity and Metabolic Age Program" data-lang-tr="Longevity ve Metabolik Yaş Programı">Longevity and Metabolic Age Program</h3>
+        <p data-lang-en="For a longer, healthier and higher-quality life, your metabolic age and lifestyle are evaluated; a personalized support plan is created for nutrition, supplements, physical activity and daily habits." data-lang-tr="Daha uzun, sağlıklı ve kaliteli bir yaşam için metabolik yaşınız ve yaşam tarzınız değerlendirilir; beslenme, takviye, fiziksel aktivite ve yaşam alışkanlıklarına yönelik kişisel destek planı oluşturulur.">
+          For a longer, healthier and higher-quality life, your metabolic age and lifestyle are evaluated; a personalized support plan is created for nutrition, supplements, physical activity and daily habits.
+        </p>
+        <a id="longevity-form-btn-en" class="programme-card-button" data-lang="en" href="https://tally.so/r/rjkbNM" target="_blank" rel="noopener noreferrer">
+          <span>Start Longevity Assessment</span>
+        </a>
+        <a id="longevity-form-btn-tr" class="programme-card-button" data-lang="tr" href="https://tally.so/r/aQaPxB" target="_blank" rel="noopener noreferrer">
+          <span>Longevity Değerlendirmesini Başlat</span>
+        </a>
+      </div>
+
+      <!-- 5. Remote Doctor Review & Follow-up -->
+      <div class="programme-card programme-card--followup">
+        <div class="programme-media" aria-hidden="true">
+          <span class="programme-number">05</span>
+          <div class="programme-visual programme-visual--followup"></div>
+          <span class="programme-media-title" data-lang-en="Mobile Doctor Follow-up" data-lang-tr="Mobil Doktor Takibi">Mobile Doctor Follow-up</span>
+          <small>Online Care</small>
+        </div>
+        <div class="card-accent"></div>
+        <h3 data-lang-en="Health+ Mobile Doctor Follow-up" data-lang-tr="Health+ Mobil Aile Doktoru Takibi">Health+ Mobile Doctor Follow-up</h3>
+        <p data-lang-en="Doctor-guided follow-up for older adults, patients with chronic conditions, limited mobility or difficulty attending hospital appointments, coordinated with family members or caregivers and including suitable home health support when appropriate." data-lang-tr="İleri yaşta, kronik hastalığı bulunan, hareket kısıtlılığı yaşayan veya hastaneye gelmekte zorlanan hastalar için; hasta yakınları ve bakıcılarla koordinasyon içinde yürütülen doktor yönlendirmeli takip, uzaktan değerlendirme ve uygun durumlarda evde sağlık desteği.">
+          Doctor-guided follow-up for older adults, patients with chronic conditions, limited mobility or difficulty attending hospital appointments, coordinated with family members or caregivers and including suitable home health support when appropriate.
+        </p>
+        <a id="followup-form-btn-en" class="programme-card-button" data-lang="en" href="https://tally.so/r/q4k8BY" target="_blank" rel="noopener noreferrer">
+          <span>Apply for Follow-up</span>
+        </a>
+        <a id="followup-form-btn-tr" class="programme-card-button" data-lang="tr" href="https://tally.so/r/dWkJNr" target="_blank" rel="noopener noreferrer">
+          <span>Takip başvurusu yap</span>
+        </a>
+      </div>
+
+      <!-- 6. Emergency & Quick Support -->
+      <div class="programme-card programme-card--emergency">
+        <div class="programme-media" aria-hidden="true">
+          <span class="programme-number">06</span>
+          <div class="programme-visual programme-visual--emergency"></div>
+          <span class="programme-media-title" data-lang-en="Quick Support" data-lang-tr="Hızlı Destek">Quick Support</span>
+          <small>Urgent Contact</small>
+        </div>
+        <div class="card-accent"></div>
+        <h3 data-lang-en="Emergency & Quick Support" data-lang-tr="Acil Yardım / Hızlı Destek">Emergency & Quick Support</h3>
+        <p data-lang-en="For situations requiring urgent medical assistance or rapid feedback, contact us directly." data-lang-tr="Acil veya hızlı geri dönüş gerektiren durumlar için bizimle doğrudan iletişime geçin.">
+          For situations requiring urgent medical assistance or rapid feedback, contact us directly.
+        </p>
+        <a id="quick-support-form-btn-en" class="programme-card-button" data-lang="en" href="https://wa.me/905338428459?text=Hello%2C%20I%20need%20urgent%20assistance%20regarding%20Health%2B." target="_blank" rel="noopener noreferrer">
+          <span>Get Quick Support</span>
+        </a>
+        <a id="quick-support-form-btn-tr" class="programme-card-button" data-lang="tr" href="https://wa.me/905338428459?text=Merhaba%2C%20Health%2B%20hakk%C4%B1nda%20h%C4%B1zl%C4%B1%20destek%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">
+          <span>Hızlı Destek Al</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- 6. How it works -->
+    <section class="how-it-works bg-light py-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-lang-en="How Health+ Works" data-lang-tr="Health+ Nasıl Çalışır?">How Health+ Works</h2>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="step-number">1</div>
+                    <h4 data-lang-en="Complete the short assessment" data-lang-tr="Kısa değerlendirmeyi tamamlayın">Complete the short assessment</h4>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-number">2</div>
+                    <h4 data-lang-en="Doctor-led review" data-lang-tr="Doktor değerlendirmesi">Doctor-led review</h4>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-number">3</div>
+                    <h4 data-lang-en="Recommended tests or check-up pathway" data-lang-tr="Önerilen testler veya check-up rotası">Recommended tests or check-up pathway</h4>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-number">4</div>
+                    <h4 data-lang-en="Follow-up and next steps" data-lang-tr="Takip ve sonraki adımlar">Follow-up and next steps</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Trust Statement -->
+    <section class="trust-strip py-section">
+        <div class="container">
+            <div class="trust-panel text-center">
+                <span class="section-kicker" data-lang-en="A structured pathway" data-lang-tr="Yapılandırılmış bir süreç">A structured pathway</span>
+                <h2 class="section-title" data-lang-en="Doctor-led planning. Hospital-based diagnostics. Online follow-up." data-lang-tr="Doktor liderliğinde planlama. Hastane altyapısında tetkik. Online takip.">Doctor-led planning. Hospital-based diagnostics. Online follow-up.</h2>
+                <p class="section-desc" data-lang-en="Health+ combines clinical judgement, personalised assessment and coordinated follow-up rather than a one-size-fits-all check-up package." data-lang-tr="Health+, herkese aynı standart check-up paketi yerine klinik değerlendirme, kişiselleştirilmiş analiz ve koordineli takip yaklaşımını bir araya getirir.">Health+ combines clinical judgement, personalised assessment and coordinated follow-up rather than a one-size-fits-all check-up package.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Final CTA -->
+    <section class="final-cta bg-navy text-white py-section" id="assessment">
+        <div class="container text-center cta-content">
+            <h2 class="section-title text-white" data-lang-en="Start with a short assessment." data-lang-tr="Kısa bir değerlendirme ile başlayın.">Start with a short assessment.</h2>
+            <p class="section-desc" data-lang-en="Our clinical team will review your information and guide you toward the most appropriate next step." data-lang-tr="Klinik ekibimiz bilgilerinizi inceleyecek ve sizi en uygun sonraki adıma yönlendirecektir.">Our clinical team will review your information and guide you toward the most
+                appropriate next step.</p>
+            <div class="hero-buttons center-buttons">
+                <a href="#programmes" class="btn btn-primary" data-lang-en="Sağlık Taramanıza Başlayın" data-lang-tr="Sağlık Taramanıza Başlayın">Sağlık Taramanıza Başlayın</a>
+                <a href="https://wa.me/905391057053?text=Hello%2C%20I%20would%20like%20more%20information%20about%20Kamilo%C4%9Flu%20Hospital%20Health%2B."
+                    class="btn btn-secondary" id="contact" target="_blank" rel="noopener noreferrer" data-lang-en="Contact via WhatsApp" data-lang-tr="WhatsApp ile İletişime Geçin">Contact via
+                    WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Safety Note -->
+    <section class="safety-note bg-light">
+        <div class="container text-center">
+            <p data-lang-en="Kamiloğlu Hospital Health+ is not an emergency service. If you have chest pain, severe shortness of breath, fainting, neurological symptoms or any urgent complaint, please seek emergency medical care immediately." data-lang-tr="Kamiloğlu Hospital Health+ bir acil servis değildir. Göğüs ağrısı, şiddetli nefes darlığı, bayılma, nörolojik semptomlar veya acil bir şikayetiniz varsa, lütfen derhal acil tıbbi yardım alın.">Kamiloğlu Hospital Health+
+                is not an emergency service. If you have chest pain, severe shortness of breath, fainting, neurological
+                symptoms or any urgent complaint, please seek emergency medical care immediately.</p>
+        </div>
+    </section>
+<!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; Kamiloğlu Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- URL Parameter Tracking Script -->
+    <script>
+        // Language Switch Logic
+        window.setLang = function(lang) {
+            document.body.className = 'lang-' + lang;
+            
+            document.querySelectorAll('[data-lang-en]').forEach(el => {
+                if (lang === 'tr' && el.getAttribute('data-lang-tr')) {
+                    el.innerHTML = el.getAttribute('data-lang-tr');
+                } else {
+                    el.innerHTML = el.getAttribute('data-lang-en');
+                }
+            });
+            
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-tr').classList.remove('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set default language
+            setLang('tr');
+            
+            // Read URL parameters
+            const params = new URLSearchParams(window.location.search);
+            const appendParams = new URLSearchParams();
+            
+            // Safe extraction of required patient fields
+            const fields = ['first_name', 'last_name', 'phone_number', 'contact_id'];
+            fields.forEach(field => {
+                if (params.has(field) && params.get(field)) {
+                    appendParams.append(field, params.get(field));
+                }
+            });
+            
+            // Always append source
+            appendParams.append('source', 'healthplus_landing');
+
+            // Helper function to update link
+            function updateLink(id, pathway) {
+                const btn = document.getElementById(id);
+                if (!btn) return;
+                
+                const baseUrl = btn.getAttribute('href');
+                if (!baseUrl) return;
+
+                const specificParams = new URLSearchParams(appendParams);
+                specificParams.append('pathway', pathway);
+                
+                const separator = baseUrl.includes('?') ? '&' : '?';
+                btn.setAttribute('href', baseUrl + separator + specificParams.toString());
+            }
+
+            // Update all buttons safely
+            updateLink('cardio-form-btn-en', 'cardiovascular');
+            updateLink('cardio-form-btn-tr', 'cardiovascular');
+            updateLink('genetic-form-btn-en', 'genetic_family_history');
+            updateLink('genetic-form-btn-tr', 'genetic_family_history');
+            updateLink('longevity-form-btn-en', 'longevity_metabolic_age');
+            updateLink('longevity-form-btn-tr', 'longevity_metabolic_age');
+            updateLink('checkup-form-btn-en', 'personalised_checkup');
+            updateLink('checkup-form-btn-tr', 'personalised_checkup');
+            updateLink('followup-form-btn-en', 'mobile_family_doctor');
+            updateLink('followup-form-btn-tr', 'mobile_family_doctor');
+            updateLink('quick-support-form-btn-en', 'emergency_support');
+            updateLink('quick-support-form-btn-tr', 'emergency_support');
+        });
+    </script>
+    <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {})); }</script>
+
+<script>
+(function() {
+  const slides = document.querySelectorAll('#heroSlideshow .hero-slide');
+  if (!slides.length) return;
+  let current = 0;
+  setInterval(() => {
+    slides[current].classList.remove('active');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('active');
+  }, 3500);
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "Kamiloğlu Hospital Health+",
+  "short_name": "Health+",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#F5F8FB",
+  "theme_color": "#071B33",
+  "description": "Doctor-led preventive healthcare and health planning programme.",
+  "icons": []
+}
